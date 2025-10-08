@@ -78,6 +78,7 @@
   }
   
   .info p {
+    font-weight: 600;
     font-size: 0.9rem;
     color: #222;
     line-height: 1.5;
@@ -86,7 +87,8 @@
   
   .info span {
     color: red;
-    font-weight: bold;
+    font-weight: 800;
+    
   }
   
   /* Reset password section */
@@ -108,6 +110,7 @@
     font-size: 0.9rem;
     color: #000;
     margin-bottom: 6px;
+    font-weight: 600;
   }
   
   .reset-section a {
