@@ -1,84 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<link rel="stylesheet" href="./styles.css">
-<title >Enterprise Login Form</title>
-<link rel="icon" type="image/png" href="images/logo 2.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Login Form</title>
+  <link rel="icon" type="image/png" href="image/logo 2.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-</body>
- 
-<div class="container">
-    <div class="label logo">
-        <img src="./images/newlogo.png" alt="">
-        <h2>Enterprise Login Form</h2>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="image/newlogo.png" alt="Enterprise Logo" class="logo">
+      <h2>Enterprise Login Form</h2>
     </div>
-    <form action="#">
-      
-        <div class="">
-          <input type="text" id="name" name="name" placeholder="Username" required>
-        </div>
-        <div>
-          <input type="email" id="email" name="email" placeholder="Password" required>
-        </div>
+
+    <form action="#" class="login-form">
+      <input type="text" id="name" name="name" placeholder="Username" required>
+      <input type="password" id="password" name="password" placeholder="Password" required>
       <button type="submit">LOGIN</button>
 
-<p style="color: red; margin-right: auto;font-weight:bold;font-size: small;">
-  Retail Store & Minute Clinic Colleagues: <b style="color: black;">Enter your 7 Digit</b>
-</p>
-<p style="color: black;  margin-right: auto;font-weight:bold;font-size: small;" >
-  Employee/Contractor ID number and password
-</p>
+      <div class="info">
+        <p><span>Retail Store & Minute Clinic Colleagues:</span> Enter your 7 Digit Employee/Contractor ID number and password</p>
+        <p><span>Corporate Retail & PBM Colleagues:</span> Enter your computer (Windows) ID and password</p>
+        <p><span>Health Care Business (HCB) Colleagues:</span> Enter your A or N ID and password</p>
+        <p><span>Health Care Delivery (SGFY and OSH) Colleagues:</span> Enter your ID and password</p>
+      </div>
 
-<p style="color: red; margin-right: auto;font-weight:bold;font-size: small;">
-  Corporate Retail & PBM Colleagues: <b style="color: black;">Enter your computer </b>
-</p>
-<p style="color: black;  margin-right: auto; font-weight:bold;font-size: small;" >
-  (Windows) ID and password
-</p>
-
-<p style="color: red; margin-right: auto;font-weight:bold;font-size: small;">
-  Health Care Business(HCB)Colleagues: <b style="color: black;">Enter your</b>
-</p>
-<p style="color: black;  margin-right: auto; font-weight:bold;font-size: small;" >
-  A or N ID and password
-</p>
-
-<p style="color: red; margin-right: auto;font-weight:bold;font-size: small;">
-  Health Care Delivery(SGFY and OSH)Colleagues: <b style="color: black;">Enter your </b>
-</p>
-<p style="color: black;  margin-right: auto; font-weight:bold;font-size: small;" >
-  and password
-</p>
-<br>
-
-
-
-
-<p style="color: black; margin-right: auto;font-weight:bold;font-size: small;">
-  Having issues logging in?
-</p>
-<p style="color:black; margin-right: auto;font-weight:bold;font-size: small;">
-  Retail Store & Minute Clinic Colleagues:<b style="color: rgb(41, 41, 170);">
-    <a  style="text-decoration: none;" href="https://mypassword.cvs.com/">Reset Password</a></b>
-</p>
-<p style="color:black; margin-right: auto;font-weight:bold;font-size: small;">
-  Corporate Retail & PBM Colleagues:<b style="color: rgb(41, 41, 170);">
-    <a  style="text-decoration: none;" href="https://mypassword.cvs.com/">Reset Password</a></b>
-</p>
-
- <p style="color:black; margin-right: auto;font-weight:bold;font-size: small;">
-  Health Care Business(HCB)Colleagues:<b style="color: rgb(41, 41, 170);">
-    <a  style="text-decoration: none;" href="https://mypassword.cvs.com/">Reset Password</a></b>
-</p>
-
-<p style="color:black; margin-right: auto; font-weight:bold;font-size: small;">
-  Health Care Delivery(SGFY and OSH):<b style="color: rgb(41, 41, 170);">
-    <a  style="text-decoration: none;" href="https://mypassword.cvs.com/">Reset Password</a></b>
-</p>
-
-
-</form>
+      <div class="reset-section">
+        <p>Having issues logging in?</p>
+        <ul>
+          <li>Retail Store & Minute Clinic: <a href="https://mypassword.cvs.com/">Reset Password</a></li>
+          <li>Corporate Retail & PBM: <a href="https://mypassword.cvs.com/">Reset Password</a></li>
+          <li>Health Care Business (HCB): <a href="https://mypassword.cvs.com/">Reset Password</a></li>
+          <li>Health Care Delivery (SGFY & OSH)Colleagues: <a href="https://mypassword.cvs.com/">Reset Password</a></li>
+        </ul>
+      </div>
+    </form>
+  </div>
 </body>
 </html>

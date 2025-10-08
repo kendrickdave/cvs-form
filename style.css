@@ -1,0 +1,163 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b60000; /* Red background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  /* Main container */
+  .container {
+    background: #fff;
+    border-radius: 15px;
+    max-width: 450px;
+    width: 100%;
+    padding: 30px 25px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Header section */
+  .header {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .logo {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+  
+  .header h2 {
+    color: #333;
+    font-size: 1.4rem;
+  }
+  
+  /* Login form */
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .login-form input {
+    padding: 12px;
+    border: none;
+    font-size: 1rem;
+    width: 100%;
+  }
+  
+  .login-form input:focus {
+    outline: none;
+    border: none;
+  }
+  
+  button {
+    background-color: #808080;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  
+  /* Info text section */
+  .info {
+    margin-top: 20px;
+  }
+  
+  .info p {
+    font-size: 0.9rem;
+    color: #222;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+  
+  .info span {
+    color: red;
+    font-weight: bold;
+  }
+  
+  /* Reset password section */
+  .reset-section {
+    margin-top: 20px;
+  }
+  
+  .reset-section p {
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+  }
+  
+  .reset-section ul {
+    list-style-type: none;
+  }
+  
+  .reset-section li {
+    font-size: 0.9rem;
+    color: #000;
+    margin-bottom: 6px;
+  }
+  
+  .reset-section a {
+    color: #0040ff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .reset-section a:hover {
+    text-decoration: underline;
+  }
+  
+  /* =====================================
+     RESPONSIVE MEDIA QUERIES
+     ===================================== */
+  
+  /* Small devices (phones, iPhone SE–15) */
+  @media (max-width: 480px) {
+    .container {
+      padding: 20px 15px;
+      max-width: 100%;
+    }
+  
+    .header h2 {
+      font-size: 1.2rem;
+    }
+  
+    .login-form input,
+    button {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  
+    .info p,
+    .reset-section li {
+      font-size: 0.8rem;
+    }
+  }
+  
+  /* Tablets (portrait & landscape) */
+  @media (max-width: 768px) {
+    .container {
+      max-width: 500px;
+    }
+  }
+  
+  /* Larger screens */
+  @media (min-width: 1024px) {
+    .container {
+      max-width: 550px;
+    }
+  }
+  
