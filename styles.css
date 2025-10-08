@@ -12,12 +12,15 @@ body {
   align-items: center;
   justify-content: center;
   color: white;
-  text-align: center;
+  text-align: center; 
+   font-family: Arial, sans-serif;
 }
 
 /* Responsive container */
 .container {
-  width: 540px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  width: 600px;
   background: #fff;
   border-radius: 10px;
   overflow: hidden;
@@ -91,3 +94,6 @@ button {
     font-size: 1.8rem;
   }
 }
+
+
+
