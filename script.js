@@ -39,7 +39,7 @@ submitBtn.addEventListener("click", async (e) => {
 });
 
 function resetButton() {
-  submitBtn.textContent = "Submit";
+  submitBtn.textContent = "submit";
   submitBtn.style.opacity = "1";
   submitBtn.disabled = false;
 }
